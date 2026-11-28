@@ -104,7 +104,7 @@ Las siete fotos de ahora son marcadores con las iniciales. Para reemplazarlas:
 ```
 santiago-cerrizuela.jpg
 andrea-dominguez.jpg
-francisco-cortez.jpg
+francisco-cortes.jpg
 sisay-alemu.jpg
 irene-lois-bermejo.jpg
 enrico-frigoli.jpg
